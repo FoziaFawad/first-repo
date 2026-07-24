@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first webpage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Qualification</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h1>First Webpage</h1>
+        <p>This website is designed for practice purposes as this is my first website which I have built myself.</p>
+
+        <section class="hero-card">
+            <img src="images/first-website.svg" alt="A simple illustration of a first webpage" />
+            <div class="hero-content">
+                <h2>Welcome to my learning journey</h2>
+                <p>Every button, image, and color here represents a small step in building something real.</p>
+                <div class="button-group">
+                    <button id="changeBtn">Change Text</button>
+                    <button id="toggleBtn">Show a fun fact</button>
+                </div>
+                <p id="message"></p>
+                <p id="fact" class="fact-text"></p>
+            </div>
+        </section>
+
+        <section class="cards">
+            <article class="card">
+                <h3>HTML</h3>
+                <p>Structures the content of the page.</p>
+            </article>
+            <article class="card">
+                <h3>CSS</h3>
+                <p>Styles the page and makes it look better.</p>
+            </article>
+            <article class="card">
+                <h3>JavaScript</h3>
+                <p>Adds interactivity and makes the page feel alive.</p>
+            </article>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
